@@ -1,3 +1,7 @@
+.venv/
 venv/
+.agents/
 cache/
 __pycache__/
+data/*.joblib
+data/*.parquet
